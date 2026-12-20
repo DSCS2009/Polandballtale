@@ -1,0 +1,14 @@
+.deps/
+build/
+dist/
+*.exe
+*.dll
+*.o
+*.d
+*.log
+*.win
+*.key
+*.tmp
+*.zip
+*.user
+.vs/

@@ -1,0 +1,10 @@
+{
+    "configurations": [{
+        "name": "Windows",
+        "compilerPath": "C:/Program Files/RedPanda-Cpp/MinGW64/bin/g++.exe",
+        "cppStandard": "c++17",
+        "includePath": ["${workspaceFolder}/src", "${workspaceFolder}/.deps/SDL*/x86_64-w64-mingw32/include", "${workspaceFolder}/.deps/jsoncpp-1.9.8/include", "${workspaceFolder}/.deps/cryptopp-CRYPTOPP_8_9_0"],
+        "defines": ["CRYPTOPP_DISABLE_ASM","NOMINMAX"]
+    }],
+    "version": 4
+}
